@@ -1,0 +1,16 @@
+body {
+    background-color: #00447c;
+}
+
+h1, h2{
+    color: #ffcb05;
+    text-align: center;
+    font-family: Georgia, Times, 'Times New Roman', serif;
+}
+
+p, form {
+    color: #ffcb05;
+    text-align: center;
+    font-size: 25px;
+    font-family: Georgia, Times, 'Times New Roman', serif;
+}
